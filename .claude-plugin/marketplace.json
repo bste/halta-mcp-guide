@@ -1,0 +1,14 @@
+{
+  "name": "halta",
+  "owner": {
+    "name": "Halta",
+    "url": "https://halta.camp"
+  },
+  "plugins": [
+    {
+      "name": "halta",
+      "source": "./",
+      "description": "Halta MCP server for Claude Code: motorhome places, weather, snow and routes in Europe."
+    }
+  ]
+}

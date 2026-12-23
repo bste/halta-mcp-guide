@@ -1,0 +1,11 @@
+{
+  "name": "halta",
+  "displayName": "Halta",
+  "version": "1.0.0",
+  "description": "Halta: motorhome stopovers, campsites, dump stations, water, LPG, public toilets, ski lifts, weather and snow, and motorhome routes across Europe. No sign-in.",
+  "author": { "name": "Halta" },
+  "homepage": "https://halta.camp/developers/",
+  "repository": "https://github.com/bste/halta-mcp-guide",
+  "keywords": ["motorhome", "campervan", "camping", "campsite", "stopover", "ski", "snow", "weather", "route", "europe", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "halta",
+  "version": "1.0.0",
+  "description": "Halta: motorhome stopovers, campsites, dump stations, water, LPG, public toilets, ski lifts, weather and snow, and motorhome routes across Europe. No sign-in.",
+  "mcpServers": {
+    "halta": {
+      "httpUrl": "https://mcp.halta.camp/public"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
