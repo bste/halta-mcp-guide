@@ -48,7 +48,7 @@ No sign-in is needed in any client.
 
 ### Claude (claude.ai, Claude Desktop) and ChatGPT
 
-Use the Halta Camp connector from Claude's directory and the Halta Camp plugin from ChatGPT's, where they are listed. Or add a custom connector by hand with the address `https://mcp.halta.camp/public` (Claude: Settings → Connectors → Add custom connector; no authentication).
+Use the Halta Camp connector from [Claude's directory](https://claude.ai/directory/halta-camp) and the Halta Camp plugin from [ChatGPT's directory](https://chatgpt.com/plugins/plugin_asdk_app_6b1c2f0cefd48191807fbe05de256f6e). Or add a custom connector by hand with the address `https://mcp.halta.camp/public` (Claude: Settings → Connectors → Add custom connector; no authentication).
 
 ### Claude Code
 
@@ -239,6 +239,7 @@ Questions or problems: hello@halta.camp, or open an issue in this repository.
 
 ## Links
 
+- [Halta Camp in Claude's directory](https://claude.ai/directory/halta-camp) · [in ChatGPT's directory](https://chatgpt.com/plugins/plugin_asdk_app_6b1c2f0cefd48191807fbe05de256f6e)
 - [Halta](https://halta.camp) · [Ask Halta](https://halta.camp/chat/) · [For developers](https://halta.camp/developers/)
 - [Privacy](https://halta.camp/privacy/) · [Terms](https://halta.camp/terms/) · [Legal notice](https://halta.camp/legal/)
 - [MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=camp.halta): `camp.halta/mcp`
