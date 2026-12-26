@@ -1,6 +1,6 @@
 ---
 name: halta-motorhome-answers
-description: How to answer motorhome travel questions in Europe with the Halta tools: stopovers and campsites, places near ski lifts, dump stations, water, LPG, public toilets, weather, snow and motorhome routes.
+description: How to answer motorhome travel questions in Europe with the Halta tools: stopovers and campsites, places near ski lifts, dump stations, water, LPG, public toilets, spas, rubbish points, weather, snow and motorhome routes.
 ---
 
 # Answering motorhome questions with Halta
@@ -16,8 +16,16 @@ Use the Halta tools for facts about places, weather, snow and routes. Do not ans
    - a public toilet or WC for people → `toilets`
    - filling fresh water → `water`
    - gas refill → `lpg`
+   - thermal bath, spa, sauna, hot spring → `spa`
+   - throwing away rubbish → `rubbish` (see below)
 3. If a result has only coordinates, `reverse_geocode` gives the place name.
 4. Start with a 10 km radius. If nothing is found, search again with 25 or 50 km and say that you widened the search.
+
+## Rubbish
+1. First the stopovers and campsites nearby that take it (`waste_disposal` is `yes`, or `customers` for guests), then `nearby_places` with `rubbish`.
+2. Always add one sentence: public containers are often for residents, and some are locked or need a card; check the sign on site. Do not say a container may be used unless its `access` says so.
+3. Say which materials a recycling container takes. If only recycling containers are nearby, say no container for mixed rubbish is mapped.
+4. Never suggest leaving bags beside a full or locked container.
 
 ## Near a ski lift
 For "near the lift" or "by the slopes", call `nearby_places` with `nearLifts=true` at the ski area's coordinates, for both `campsite` and `motorhome_stop`. Name the lift each place is near.
